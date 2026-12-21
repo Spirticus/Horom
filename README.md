@@ -2,7 +2,7 @@
 
 Домашняя игра для 2–10 человек. На общем экране появляются вопросы, а каждый участник голосует, рисует или придумывает ответ на своём телефоне. Можно сыграть вдвоём или собрать компанию на 6, 8 или 12 раундов.
 
-**[Скачать «Хором!» 4.1 для Windows, Linux и macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/GameHorom.zip)** · [Условия использования](LICENSE.txt)
+**[Скачать «Хором!» для Windows, Linux и macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/GameHorom.zip)** · [Условия использования](LICENSE.txt)
 
 ## Запуск
 
