@@ -1,19 +1,19 @@
-Хором! • Условия личного использования
+Horom! (Хором!) • Terms of Personal Use
 
-© 2026 «Хором!». Все права на охраняемые части игры сохраняются за их правообладателями.
+© 2026 Horom! (Хором!). The respective rights holders retain all rights
+to the protected elements of the game.
 
-Разрешается бесплатно скачать игру, установить её на свои устройства
-и запускать в личных некоммерческих целях, в том числе для игры дома
-с друзьями. Можно делиться ссылкой на официальную
-страницу игры.Можете поддержать автора, это добровольно и не даёт дополнительных прав.
+You may download the game free of charge, install it on your own devices,
+and play it for personal, noncommercial purposes, including at home with
+friends. You may share a link to the game’s official page. Supporting the
+developer is voluntary and grants no additional rights.
 
-Для продажи игры, её использования на платных мероприятиях, распространения
-копий и публикации изменённых версий требуется отдельное разрешение
-правообладателя. Исключения, предусмотренные применимым законодательством,
-и права, предоставленные условиями площадки, на которой опубликована игра,
-сохраняются.
+You must obtain separate permission from the rights holder to sell the game,
+use it at paid events, distribute copies, or publish modified versions.
+These terms do not affect any exceptions under applicable law or any rights
+granted by the terms of the platform on which the game is published.
 
-Эти условия относятся только к охраняемым элементам игры. Они не ограничивают
-права на ваши собственные материалы, в том числе рисунки и фотографии,
-и не распространяются на стороннее программное обеспечение. Node.js
-и браузер устанавливаются отдельно и используются на собственных условиях.
+These terms apply only to the protected elements of the game. They do not
+limit your rights to your own content, including drawings and photographs,
+and do not apply to third-party software. Node.js and your web browser
+are installed separately and are subject to their own terms.

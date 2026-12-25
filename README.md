@@ -1,36 +1,44 @@
-# Хором!
+# Horom! (Хором!)
 
-Домашняя игра для 2–10 человек. На общем экране появляются вопросы, а каждый участник голосует, рисует или придумывает ответ на своём телефоне. Можно сыграть вдвоём или собрать компанию на 6, 8 или 12 раундов.
+Horom! is a party game for 2–10 players. Questions appear on a shared screen, and everyone uses their phone to vote, draw, or write an answer. Play as a pair or with a group of friends. Choose 6, 8, or 12 rounds per game.
 
-**[Скачать «Хором!» для Windows, Linux и macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/HoromGame.zip)** · [Условия использования](LICENSE.txt)
+**[Download Horom! for Windows, Linux, and macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/HoromGame.zip)** · [Terms of Use](LICENSE.txt)
 
-## Версия 2
+## What’s new in version 2
 
-- На главной странице ведущий может выбрать украинский, английский или русский язык. Язык меняется у всех участников.
-- Вопросы хранятся в трёх файлах `questions_uk.txt`, `questions_en.txt` и `questions_ru.txt`. Чтобы изменить набор, отредактируйте нужный файл, сохраните его в UTF-8 и перезапустите игру.
+- The host can choose Ukrainian, English, or Russian on the home screen. The language changes for everyone in the room.
+- Each language has its own question file. To customize the questions, edit `questions_uk.txt`, `questions_en.txt`, or `questions_ru.txt`, save the file in UTF-8, and restart the game.
 
-## Запуск
+## Getting started
 
-1. Подключите компьютер и телефоны к одной домашней сети. Подойдёт Wi-Fi или кабель к тому же роутеру.
-2. Распакуйте архив `HoromGame.zip` целиком и откройте папку `Horom`. На компьютере нужна актуальная [LTS-версия Node.js](https://nodejs.org/). На телефонах достаточно браузера.
-3. В Windows откройте `START.cmd`. В Linux и macOS выполните `node server.js` в папке игры.
-4. Отсканируйте QR-код с общего экрана. Первый подключившийся игрок станет ведущим.
-5. Если хотите использовать телевизор, выведите экран по HDMI или откройте в браузере телевизора адрес из окна запуска.
+1. Connect the computer and all phones to the same home network. The computer can connect to the router over Wi-Fi or Ethernet.
+2. Extract all the files from `HoromGame.zip` and open the `Horom` folder. You’ll need the [latest LTS version of Node.js](https://nodejs.org/) on the computer. Each phone just needs a web browser.
+3. On Windows, double-click `START.cmd`. On Linux or macOS, open a terminal in the game folder and run `node server.js`.
+4. Have each player scan the QR code on the shared screen with their phone. The first player to join becomes the host.
+5. To play on a TV, connect the computer to the TV via HDMI or use the TV’s web browser to open the address shown in the startup window.
 
-Игра сама определяет адрес в домашней сети при запуске. Если выбран другой адаптер, закройте сервер и запустите `NETWORK.cmd` в Windows или `node server.js --choose` в терминале. В архиве есть инструкция по подключению «Сеть.txt» и правила «Как-играть.txt».
+Horom! automatically detects your computer’s local network address when it starts. If it picks the wrong network adapter, stop the server. On Windows, run `NETWORK.cmd`. On Linux or macOS, run `node server.js --choose` in the game folder.
 
-## Поддержка игры
+The archive includes a network setup guide (`Сеть.txt`) and the game rules (`Как-играть.txt`), both in Russian.
 
-На телефоне нажмите название сервиса. На общем экране кнопка рядом с названием открывает QR-код. Поддержка добровольная. Все раунды и повторные партии бесплатны. Интернет нужен только для перехода на страницу поддержки.
+## Support the game
 
-## Что сохраняется
+To support the developer, tap the name of a payment service on your phone. On the shared screen, select the button next to the service name to display a QR code.
 
-Игровая комната работает по локальному HTTP. Используйте доверенную сеть. Код комнаты виден на общем экране. Имена, ответы, рисунки и селфи не записываются сервером на диск. На компьютере сохраняются только номера встроенных заданий для уменьшения повторов. Звук и графика работают локально. Для чтения вслух нужен голос для выбранного языка на устройстве.
+Contributions are optional. All rounds and rematches are free. You only need an internet connection to visit the support page.
 
-Игра бесплатна для личного использования. [Условия использования](LICENSE.txt). Создано при поддержке ChatGPT.
+## Privacy and local storage
 
-## Проверка архива
+The game uses HTTP over your local network, so play on a network you trust. The room code is visible on the shared screen.
 
-SHA-256 для `HoromGame.zip`
+The server never saves player names, answers, drawings, or selfies to disk. To reduce repeats, it saves only the IDs of built-in prompts on the computer.
+
+Sound and graphics run locally. To hear questions read aloud, you’ll need a voice for the selected language installed on your device.
+
+Horom! is free for personal use. [Terms of Use](LICENSE.txt). Created with help from ChatGPT.
+
+## Verify the download
+
+SHA-256 checksum for `HoromGame.zip`
 
 `a574ba66e0f727c1a7e5912a890a547645816aa0f62997708f605e3b3c672009`
