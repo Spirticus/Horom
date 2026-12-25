@@ -41,4 +41,4 @@ Horom! is free for personal use. [Terms of Use](LICENSE.txt). Created with help 
 
 SHA-256 checksum for `HoromGame.zip`
 
-`a574ba66e0f727c1a7e5912a890a547645816aa0f62997708f605e3b3c672009`
+`8098c826af025237ae25b094a9cc26e841c9acf749f52b96b0f6ec5c97a6929b`
