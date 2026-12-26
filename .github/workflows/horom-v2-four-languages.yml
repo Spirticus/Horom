@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   publish:
-    if: github.repository == 'Spirticus/Horom' && github.event.before == '53081138a91b0f9a31e4a57fd5f45e91ae9f060c'
+    if: github.repository == 'Spirticus/Horom' && github.event.before == 'd1fab5351d6a1be27ee713ea07ad8b9bd64c2ea8'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -17,7 +17,7 @@ jobs:
           GH_REPO: Spirticus/Horom
         run: |
           set -euo pipefail
-          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/Spirticus/Horom/contents/HoromGame.zip?ref=53081138a91b0f9a31e4a57fd5f45e91ae9f060c' > HoromGame.zip
+          gh api 'repos/Spirticus/Horom/contents/HoromGame.zip?ref=53081138a91b0f9a31e4a57fd5f45e91ae9f060c' --jq .content | base64 --decode > HoromGame.zip
           echo 'c1d2319c22b65b23c6fc7ddc1a2da8c04eeeb5d02beb76ebd1a17ba26045f320  HoromGame.zip' | sha256sum --check
           unzip -tq HoromGame.zip
           test "$(gh api repos/Spirticus/Horom/releases/tags/v2.0.0 --jq '.assets[] | select(.name=="HoromGame.zip") | .digest')" = 'sha256:8098c826af025237ae25b094a9cc26e841c9acf749f52b96b0f6ec5c97a6929b'
