@@ -1,12 +1,34 @@
 # Horom! (Хором!)
 
-Horom! is a party game for 2–10 players, available in **four languages — Ukrainian, Czech, English, and Russian**. Questions appear on a shared screen, and everyone uses their phone to vote, draw, or write an answer. Play as a pair or with a group of friends. Choose 6, 8, or 12 rounds per game.
+**Who always carries a secret snack?** Everyone votes on their phone. When the results pop up on the big screen, you might find out the whole room picked you.
 
-**[Download Horom! for Windows, Linux, and macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/HoromGame.zip)** · [Terms of Use](LICENSE.txt)
+Horom! is a **free party game for 2–10 players**. Play in **English, Ukrainian, Czech, or Russian**. Run the game on a computer with Node.js. Show the questions on its screen or on a TV. Players scan a QR code to join in their phone’s browser. No console, account, or mobile app required.
 
-## Four languages in version 2
+**[Download Horom! for Windows, Linux, and macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/HoromGame.zip)** · [Terms of Use](LICENSE.txt) · [Verify the download](#verify-the-download)
 
-The game starts in Ukrainian. Before starting a game, the host can select a flag in the lobby to change the interface and question set for everyone. Custom questions stay in the language you wrote them in.
+## How to play
+
+- **Pick a player.** Vote for whoever fits the prompt best. You can even vote for yourself.
+- **Read minds.** One player chooses between two options. Everyone else tries to guess what that player picked.
+- **Creative rounds.** Draw a giraffe in a convertible, name a movie about your friends, or pose for a selfie. Then vote for your favorite entry.
+
+With **two players**, see how often your answers match. With **3–10 players**, the highest score wins.
+
+In **Settings**, the host can choose 6, 8, or 12 rounds and add custom questions. The selfie round has its own switch, so you can keep drawings and captions enabled without asking anyone for a photo.
+
+## Getting started
+
+1. **Set up the computer.** Install [Node.js LTS](https://nodejs.org/), extract `HoromGame.zip`, and open the `Horom` folder. Connect the computer and all phones to the same home network.
+2. **Start the game.** On Windows, double-click `START.cmd`. On Linux or macOS, open a terminal in the game folder and run `node server.js`. Keep the terminal window open while you play.
+3. **Choose a screen.** If the game doesn’t open automatically, copy the first address from the terminal into the computer’s browser. For a TV, use an HDMI cable or open the address labeled `На телевизоре` in the TV’s browser.
+4. **Choose a language.** The game starts in Ukrainian. Select the UK flag in the lobby for English. The language changes for everyone.
+5. **Join and play.** Scan the QR code with each phone, enter a nickname, and pick an avatar. The first player to join becomes the host and can start the game once at least two players have joined.
+
+Horom! automatically detects your computer’s local network address when it starts. If it picks the wrong network adapter, stop the server. On Windows, run `NETWORK.cmd`. On Linux or macOS, run `node server.js --choose` in the game folder.
+
+## Languages and custom questions in version 2
+
+The host can change the language in the lobby before each game. This switches both the interface and the built-in prompts. Custom questions stay in the language you wrote them in.
 
 The `Horom` folder includes a separate question set, quick start guide, rulebook, network guide, and license for each language.
 
@@ -18,16 +40,6 @@ The `Horom` folder includes a separate question set, quick start guide, rulebook
 | 🇷🇺 Russian | 800 | `questions_ru.txt` | `README.md` | `Как-играть.txt` | `Сеть.txt` | `LICENSE.txt` |
 
 To customize the questions, edit the file for your language in a plain text editor. Keep the section headings, put one card on each line, save the file in UTF-8, and restart the game.
-
-## Getting started
-
-1. Connect the computer and all phones to the same home network. The computer can connect to the router over Wi-Fi or Ethernet.
-2. Extract all the files from `HoromGame.zip` and open the `Horom` folder. You’ll need the [latest LTS version of Node.js](https://nodejs.org/) on the computer. Each phone just needs a web browser.
-3. On Windows, double-click `START.cmd`. On Linux or macOS, open a terminal in the game folder and run `node server.js`.
-4. Have each player scan the QR code on the shared screen with their phone. The first player to join becomes the host.
-5. To play on a TV, connect the computer to the TV via HDMI or use the TV’s web browser to open the address shown in the startup window.
-
-Horom! automatically detects your computer’s local network address when it starts. If it picks the wrong network adapter, stop the server. On Windows, run `NETWORK.cmd`. On Linux or macOS, run `node server.js --choose` in the game folder.
 
 ## Support the game
 
@@ -47,6 +59,6 @@ Horom! is free for personal use. [Terms of Use](LICENSE.txt). Created with help 
 
 ## Verify the download
 
-SHA-256 checksum for `HoromGame.zip`
+The SHA-256 checksum of `HoromGame.zip` from the `main` branch should match the value below.
 
-`c1d2319c22b65b23c6fc7ddc1a2da8c04eeeb5d02beb76ebd1a17ba26045f320`
+`1b05b3fd57daa35ec68d7ed1fb141a927610096764519fc2aa097ea97288a084`
