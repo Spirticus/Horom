@@ -1,7 +1,5 @@
 # Horom! (Хором!)
 
-**Who always carries a secret snack?** Everyone votes on their phone. When the results pop up on the big screen, you might find out the whole room picked you.
-
 Horom! is a **free party game for 2–10 players**. Play in **English, Ukrainian, Czech, or Russian**. Run the game on a computer with Node.js. Show the questions on its screen or on a TV. Players scan a QR code to join in their phone’s browser. No console, account, or mobile app required.
 
 **[Download Horom! for Windows, Linux, and macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/HoromGame.zip)** · [Terms of Use](LICENSE.txt) · [Verify the download](#verify-the-download)
