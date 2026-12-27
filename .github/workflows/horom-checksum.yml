@@ -1,0 +1,76 @@
+name: Update HoromGame.zip SHA-256
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - HoromGame.zip
+      - .github/workflows/horom-checksum.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: horom-checksum-main
+  cancel-in-progress: false
+
+jobs:
+  checksum:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Sync only the SHA-256 in the download section
+        shell: python
+        run: |
+          import hashlib
+          import re
+          import subprocess
+          from pathlib import Path
+
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+
+          def update_checksum(document, digest):
+              headers = list(re.finditer(rb"(?m)^## Verify the download[ \t]*\r?$", document))
+              if len(headers) != 1:
+                  raise SystemExit("Expected one Verify the download section in README.md")
+              start = headers[0].end()
+              section = document[start:].split(b"\n#", 1)[0]
+              hashes = list(re.finditer(rb"(?m)^[ \t]*`([0-9a-fA-F]{64})`[ \t]*\r?$", section))
+              if b"`HoromGame.zip`" not in section or len(hashes) != 1:
+                  raise SystemExit("Expected one HoromGame.zip checksum in the download section")
+              offset = start + hashes[0].start(1)
+              return document[:offset] + digest + document[offset + 64:]
+
+          git("config", "user.name", "github-actions[bot]")
+          git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+          for attempt in range(3):
+              # If main moved, recompute from the new archive and README together.
+              if attempt:
+                  git("fetch", "--no-tags", "--depth=1", "origin", "main")
+                  git("switch", "--detach", "FETCH_HEAD")
+              if Path("HoromGame.zip").is_symlink() or Path("README.md").is_symlink():
+                  raise SystemExit("Expected regular files")
+              digest = hashlib.sha256(git("show", "HEAD:HoromGame.zip")).hexdigest().encode()
+              print("HoromGame.zip SHA-256", digest.decode())
+              original = git("show", "HEAD:README.md")
+              updated = update_checksum(original, digest)
+              if updated == original:
+                  print("README.md is up to date.")
+                  break
+
+              Path("README.md").write_bytes(updated)
+              git("add", "--", "README.md")
+              if git("show", ":README.md") != updated:
+                  raise SystemExit("Unexpected formatting changes in README.md")
+              git("commit", "-m", "Update HoromGame.zip SHA-256 in README.md")
+              if subprocess.call(["git", "push", "origin", "HEAD:refs/heads/main"]) == 0:
+                  break
+          else:
+              raise SystemExit("Could not update main after three attempts")
