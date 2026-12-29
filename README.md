@@ -8,7 +8,7 @@ Horom! is a **free party game for 2–10 players**. Play in **English, Ukrainian
 
 - **Pick a player.** Vote for whoever fits the prompt best. You can even vote for yourself.
 - **Read minds.** One player chooses between two options. Everyone else tries to guess what that player picked.
-- **Creative rounds.** Draw a giraffe in a convertible, name a movie about your friends, or pose for a selfie. Then vote for your favorite entry.
+- **Creative rounds.** Draw a penguin on a first date, name a taxi service that picks you up yesterday, or pose for a selfie. Then vote for your favorite entry.
 
 With **two players**, see how often your answers match. With **3–10 players**, the highest score wins.
 
@@ -28,13 +28,15 @@ Horom! automatically detects your computer’s local network address when it sta
 
 The host can change the language in the lobby before each game. This switches both the interface and the built-in prompts. Custom questions stay in the language you wrote them in.
 
+Each language has the same **839 cards** in the same order. The set includes 239 player prompts, 200 two-choice questions, 250 writing prompts, 90 drawing prompts, and 60 selfie challenges.
+
 Open `Horom/questions/` to edit the question sets. The `Horom/information/` folder contains a quick start guide, rulebook, network guide, and license for each language.
 
 | Language | Cards | Questions | Quick start | How to play | Network setup | License |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 🇺🇦 Ukrainian | 190 | `questions_uk.txt` | `README_uk.md` | `Як-грати_uk.txt` | `Мережа_uk.txt` | `LICENSE_uk.txt` |
-| 🇨🇿 Czech | 190 | `questions_cs.txt` | `README_cs.md` | `Jak-hrat_cs.txt` | `Sit_cs.txt` | `LICENSE_cs.txt` |
-| 🇬🇧 English | 190 | `questions_en.txt` | `README_en.md` | `How-to-play_en.txt` | `Network_en.txt` | `LICENSE_en.txt` |
+| 🇺🇦 Ukrainian | 839 | `questions_uk.txt` | `README_uk.md` | `Як-грати_uk.txt` | `Мережа_uk.txt` | `LICENSE_uk.txt` |
+| 🇨🇿 Czech | 839 | `questions_cs.txt` | `README_cs.md` | `Jak-hrat_cs.txt` | `Sit_cs.txt` | `LICENSE_cs.txt` |
+| 🇬🇧 English | 839 | `questions_en.txt` | `README_en.md` | `How-to-play_en.txt` | `Network_en.txt` | `LICENSE_en.txt` |
 | 🇷🇺 Russian | 839 | `questions_ru.txt` | `README.md` | `Как-играть.txt` | `Сеть.txt` | `LICENSE.txt` |
 
 To customize the questions, edit the file for your language in a plain text editor. Keep the section headings, put one card on each line, save the file in UTF-8, and restart the game.
@@ -59,4 +61,4 @@ Horom! is free for personal use. [Terms of Use](LICENSE.txt). Created with help 
 
 The SHA-256 checksum of `HoromGame.zip` from the `main` branch or the [version 2 release](https://github.com/Spirticus/Horom/releases/tag/v2.0.0) should match the value below.
 
-`4fb3b3b68684a0785fd3920643702fa4e34766589c12e8d1cce73c0f32474849`
+`7b210590c232551f4b9cc210596a768b7a98c35c81e3acb0a68663fc24175853`
