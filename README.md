@@ -4,7 +4,7 @@ Horom! is a **free party game for 2–10 players**. Play in **English, Ukrainian
 
 **[Download Horom! for Windows, Linux, and macOS](https://github.com/Spirticus/Horom/raw/refs/heads/main/HoromGame.zip)** · [Terms of Use](LICENSE.txt) · [Verify the download](#verify-the-download)
 
-**Android (Termux)** — Horom! has also been launched successfully on an Android tablet using Termux. Joining a tablet-hosted game from other devices via QR code has yet to be verified.
+**Android (Termux)** — Horom! was tested on an Android tablet running Termux and worked as expected.
 
 ## How to play
 
